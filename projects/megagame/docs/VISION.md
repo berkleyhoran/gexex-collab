@@ -8,6 +8,8 @@
 > working toward a dimensional teleporter that reaches the god-planets hanging in the sky (note #4).
 
 ## Pillars (3-5 things every feature must serve)
+- **Rewarding, not grindy** (berk, decided): deep progression where every step feels like a discovery.
+  First metal tools are a reachable milestone.
 - _TBD, to be agreed._ Strong candidates from kdizzle's DESIGN.md that match berk's notes:
   engine-level element simulation; alchemy + magic on the same properties; planes / ley lines /
   teleportation; a world of ruins and vaults; creatures and collection. (See research/5.)
@@ -47,8 +49,9 @@ something you can play on a phone at /live/megagame/.
   and the cost on a phone/browser.
 - [ ] Camera for a voxel world: first-person, third-person, or both?
 - [ ] How do magic and science relate: separate tech trees, or the same rules seen two ways?
-- [ ] Early-game pace: how hardcore is the TFC-style start (food/temperature survival, slow knapping,
-  real ore prospecting), and how fast should a new player reach their first metal tool?
+- [x] ~~Early-game pace~~ **Decided (berk, note #7):** ore hunting better than VS/TFC (less grind, still
+  rewarding); first metal tools are a big but reachable milestone. Still open: how hardcore survival
+  (food/temperature) is, and a target time to first metal (see the proposals in IDEAS.md).
 - [ ] Teleporters: found and repaired, or crafted? Do they connect distinct biomes/regions?
 - [ ] "Biomes are like worlds": one continuous planet with very distinct regions, or separate
   world-maps linked by teleporters? (big tech + design difference)
