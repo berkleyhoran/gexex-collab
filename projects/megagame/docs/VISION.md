@@ -13,6 +13,7 @@
   teleportation; a world of ruins and vaults; creatures and collection. (See research/5.)
 
 ## Feel / references
+- berk: TerraFirmaCraft (start from nothing, stone tools, tier up through real metallurgy).
 - kdizzle: Minecraft, Vintage Story, D&D, Terraria, Fallout: New Vegas, Skyrim, the Aether mod, Noita,
   Critical Role (Aeor, levistone).
 - berk: house gaussian-splat look; dreamy, old-game, PS2-fog feel.
@@ -46,6 +47,8 @@ something you can play on a phone at /live/megagame/.
   and the cost on a phone/browser.
 - [ ] Camera for a voxel world: first-person, third-person, or both?
 - [ ] How do magic and science relate: separate tech trees, or the same rules seen two ways?
+- [ ] Early-game pace: how hardcore is the TFC-style start (food/temperature survival, slow knapping,
+  real ore prospecting), and how fast should a new player reach their first metal tool?
 - [ ] Teleporters: found and repaired, or crafted? Do they connect distinct biomes/regions?
 - [ ] "Biomes are like worlds": one continuous planet with very distinct regions, or separate
   world-maps linked by teleporters? (big tech + design difference)

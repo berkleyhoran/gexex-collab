@@ -39,6 +39,14 @@ Don't delete others' ideas; mark them `cut` with a reason if the humans decide a
   **working in Prototype 0** with materials and reactions as JSON. (kdizzle, note #5) [status: proven in prototype]
 - Voxel-by-voxel crafted staves and gear; rituals with clear feedback; an **in-game wiki** as top priority;
   low-friction inventory. (kdizzle, note #5) [status: new]
+- **TerraFirmaCraft-style start: from nothing, keep tiering up.** You start with bare hands, pick up loose
+  rocks and sticks, knap stone tools, then climb through the tiers (fire/pottery → copper → bronze → iron
+  → steel …). Every tier is earned with real-world-ish steps, not a recipe book. (berk, note #6) [status: new]
+  - Fits the element sim: smelting, alloys (bronze = copper + tin), casting molten metal into moulds,
+    and heat control are already rules in Prototype 0 (molten iron, melting points, heat).
+  - Overlaps kdizzle's "voxel-by-voxel crafted gear" and Vintage Story (his reference, itself TFC-inspired).
+  - Watch-out: TFC is famously grindy and opaque. kdizzle's "in-game wiki" and "clear feedback" pillars
+    are the counterweight. Aim for TFC depth with Vintage Story clarity.
 
 ## Multiplayer & social
 
