@@ -27,6 +27,9 @@ something you can play on a phone at /live/megagame/.
   leaned **phone-first browser** (three.js + splats, [research/1](research/1-engine-options.md)). Options:
   (a) C# desktop first, (b) browser/phone first, (c) C# sim core with a browser client later, or
   (d) the rules as shared data and two clients. Berk + kdizzle decide.
+  *Data so far:* the element rules ported to JavaScript run as fast as the C# build on the same machine
+  ([research/6](research/6-element-sim-in-browser.md)); the phone number is pending (tap ⏱ Phone bench in
+  the prototype preview).
 - [ ] What's the core loop: what does the player do minute to minute?
 - [ ] Genre and camera (2D/3D, top-down/third-person/first-person)?
 - [ ] Single-player, co-op, or multiplayer? (Multiplayer needs a server; ask the steward for options.)

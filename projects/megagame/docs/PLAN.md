@@ -11,6 +11,7 @@ at /preview/... that test the core loop.
 Current M0 scope:
 - Answer the blocking questions in VISION.md, **platform + engine first** (C# desktop vs browser).
 - Done: kdizzle's Prototype 0 (element sim depth), see research/5.
+- Done: element sim ported to the browser (`megagame-proto-elements`, PR #5), see research/6. Needs a real-phone bench.
 - Engine spike: the same fog scene on a phone in three.js and the house splat engine
   ([research/1-engine-options.md](research/1-engine-options.md)).
 - Once the core loop is chosen: 1-3 throwaway loop prototypes. Tasks get created then.
