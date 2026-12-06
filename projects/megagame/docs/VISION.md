@@ -1,6 +1,10 @@
 # Vision
 
 > One-sentence pitch: _TBD (berk + kdizzle)_
+>
+> **Candidate (from berk's note #3, not yet agreed):** a gaussian-splat voxel survival sandbox on an
+> alien planet where every voxel is a real element; you grow from a stranded human into a wizard
+> who masters the planet's tiers through alchemy, magic and science and multiblock machines.
 
 ## Pillars (3-5 things every feature must serve)
 - _TBD_
@@ -22,3 +26,8 @@ something you can play on a phone at /live/megagame/.
   is three.js plus a splat-rendering spike (task on the board). This depends on the genre/camera answer.
 - [ ] Art + audio direction (the box can make splat models, FLUX art, music in gexdaw)
 - [ ] Working title
+- [ ] Element sim depth: how "real" is the chemistry? (full periodic table vs a curated ~20-40
+  elements + alloys; simple recipes vs a real reaction/temperature model)
+- [ ] Camera for a voxel world: first-person, third-person, or both?
+- [ ] How do magic and science relate: separate tech trees, or the same rules seen two ways?
+- [ ] Teleporters: found and repaired, or crafted? Do they connect distinct biomes/regions?
