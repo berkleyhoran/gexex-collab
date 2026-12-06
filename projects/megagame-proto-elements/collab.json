@@ -1,0 +1,7 @@
+{
+  "title": "Megagame proto: element sim in the browser",
+  "kind": "tool",
+  "description": "Throwaway prototype: kdizzle's Prototype 0 element rules ported to JS, with a phone bench.",
+  "owners": ["berk", "kdizzle"],
+  "publish": "public"
+}
