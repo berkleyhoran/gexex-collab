@@ -50,8 +50,9 @@ something you can play on a phone at /live/megagame/.
 - [ ] Camera for a voxel world: first-person, third-person, or both?
 - [ ] How do magic and science relate: separate tech trees, or the same rules seen two ways?
 - [x] ~~Early-game pace~~ **Decided (berk, note #7):** ore hunting better than VS/TFC (less grind, still
-  rewarding); first metal tools are a big but reachable milestone. Still open: how hardcore survival
-  (food/temperature) is, and a target time to first metal (see the proposals in IDEAS.md).
+  rewarding); first metal tools are a big but reachable milestone. Ore-hunting mechanics picked (see
+  DECISIONS.md). Still open: how hardcore survival (food/temperature) is.
+- [ ] **Test:** time to first copper tool. Working target ~45-90 min; needs a playable prototype.
 - [ ] Teleporters: found and repaired, or crafted? Do they connect distinct biomes/regions?
 - [ ] "Biomes are like worlds": one continuous planet with very distinct regions, or separate
   world-maps linked by teleporters? (big tech + design difference)

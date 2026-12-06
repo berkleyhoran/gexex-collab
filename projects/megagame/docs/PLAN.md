@@ -11,6 +11,8 @@ at /preview/... that test the core loop.
 Current M0 scope:
 - Answer the blocking questions in VISION.md, **platform + engine first** (C# desktop vs browser).
 - Done: kdizzle's Prototype 0 (element sim depth), see research/5.
+- Later prototype (once platform is picked): an early-game loop (bare hands → stone tools → river
+  panning / surface copper → first copper tool) to measure time-to-first-metal against the 45-90 min target.
 - Done: element sim ported to the browser (`megagame-proto-elements`, PR #5), see research/6. Needs a real-phone bench.
 - Engine spike: the same fog scene on a phone in three.js and the house splat engine
   ([research/1-engine-options.md](research/1-engine-options.md)).

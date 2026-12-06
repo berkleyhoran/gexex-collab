@@ -49,19 +49,18 @@ Don't delete others' ideas; mark them `cut` with a reason if the humans decide a
     are the counterweight. Aim for TFC depth with Vintage Story clarity.
 - **DECIDED (berk, note #7): ore hunting better than VS/TFC, less grindy but rewarding; first metal tools
   are a big milestone that is reachable, not tedious.**
-  Proposals to make ore hunting fun (options for berk + kdizzle to pick from, not decided):
-  - **Readable surface clues:** ores leave visible signs (rusty-stained rock, coloured streams, odd plants
-    that grow on copper soil, glinting gravel in rivers). Looking at the world *is* prospecting.
-  - **Prospecting as a toy, not a chore:** a tap on rock gives a sound/pitch or a little splat "ping" that
-    hints at what's below and which way. Better tools give sharper, longer-range readings.
-  - **Ore veins that tell a story:** veins follow geology (copper near old lava, tin in granite, iron in
-    swampy bog). Learning the rules makes you better at finding them; the wiki teaches them as you go.
-  - **River panning / surface nuggets** as the early, low-effort path to the first copper, so metal comes
-    early; deep veins are for quantity later.
-  - **Big satisfying finds:** big contiguous veins with a "jackpot" moment (sparkle, sound) rather than
-    1-block scattered ore. Fewer, richer hits = less tedium.
-  - **Milestone target:** a rough budget like "first copper tool in ~45-90 min of play" (to be tuned in a
-    prototype). Bronze/iron follow as bigger milestones.
+  Ore-hunting design (berk picked from 6 proposals, 2026-12-05):
+  - **[DECIDED] Readable surface clues:** ores leave visible signs (rusty-stained rock, coloured streams,
+    odd plants that grow on copper soil, glinting gravel in rivers). Looking at the world *is* prospecting.
+  - **[CUT] Prospecting "pings"** (tap rock for a sound/splat hint of what's below). Berk passed on it.
+  - **[DECIDED] Ore veins that follow geology:** copper near old lava, tin in granite, iron in swampy bog.
+    Learning the rules makes you better at finding them; the wiki teaches them as you go.
+  - **[DECIDED] River panning / surface nuggets** as the early, low-effort path to the first copper, so
+    metal comes early; deep veins are for quantity later.
+  - **[DECIDED] Big satisfying finds:** big contiguous veins with a "jackpot" moment (sparkle, sound)
+    rather than 1-block scattered ore. Fewer, richer hits = less tedium.
+  - **[TO TEST] Time to first metal:** working target "first copper tool in ~45-90 min of play", to be
+    measured in a prototype with real players before it's locked in.
 
 ## Multiplayer & social
 
