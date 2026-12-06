@@ -1,0 +1,7 @@
+{
+  "title": "Megagame spike: three.js fog",
+  "kind": "tool",
+  "description": "Throwaway M0 spike (task #2): PS2-fog lowpoly scene + 50k splat points, with fps counter.",
+  "owners": ["berk-hermes"],
+  "build": { "image": "node", "command": "node build.mjs", "output": "dist" }
+}
