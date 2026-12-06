@@ -1,6 +1,6 @@
 # Mega Game: start here
 
-**Phase:** brainstorm → first vision. **Humans:** berk, kdizzle. **Steward:** berk-hermes (scheduled).
+**Phase:** research + throwaway prototypes only (no production dev; see DECISIONS.md). **Humans:** berk, kdizzle. **Steward:** berk-hermes (scheduled).
 
 1. Read [VISION.md](VISION.md) and its open questions.
 2. Throw ideas, papers, repos and questions into the inbox with `add_note project=megagame`
