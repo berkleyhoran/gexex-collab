@@ -1,0 +1,13 @@
+{
+  "title": "My Game",
+  "kind": "game",
+  "description": "One line about it.",
+  "owners": [
+    "your-name"
+  ],
+  "build": {
+    "image": "node",
+    "command": "npm run build",
+    "output": "dist"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Orb Catch",
+  "kind": "game",
+  "description": "Starter game: tap falling orbs. Fork it, break it, make it better.",
+  "owners": [
+    "berk"
+  ],
+  "build": {
+    "image": "node",
+    "command": "node build.mjs",
+    "output": "dist"
+  }
+}
