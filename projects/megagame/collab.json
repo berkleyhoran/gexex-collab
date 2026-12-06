@@ -1,0 +1,9 @@
+{
+  "title": "Mega Game (working title)",
+  "kind": "game",
+  "description": "Berk + kdizzle's mega project. Brainstorming now; see docs/.",
+  "owners": [
+    "berk",
+    "kdizzle"
+  ]
+}
