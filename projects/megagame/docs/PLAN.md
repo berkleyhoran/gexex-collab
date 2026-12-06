@@ -17,6 +17,8 @@ Current M0 scope:
 - Engine spike: the same fog scene on a phone in three.js and the house splat engine
   ([research/1-engine-options.md](research/1-engine-options.md)).
 - Once the core loop is chosen: 1-3 throwaway loop prototypes. Tasks get created then.
+- **Proposed by kdizzle (2026-12-06):** a chain of 5 audit-gated loop prototype slices (camera + hands,
+  ore hunting, first metal, the learning wiki, magic as the same sim). See [SLICES.md](SLICES.md).
 
 ## M1: First playable slice
 _Defined after M0._

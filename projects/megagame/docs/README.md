@@ -13,5 +13,6 @@
 | [VISION.md](VISION.md) | pitch, pillars, feel, open questions |
 | [IDEAS.md](IDEAS.md) | every idea, by theme, credited |
 | [PLAN.md](PLAN.md) | milestones → playable slices |
+| [SLICES.md](SLICES.md) | audit-gated prototype slices for agents, and the audit rubric |
 | [DECISIONS.md](DECISIONS.md) | what the humans decided, when, why |
 | [research/](research/README.md) | papers, repos, references, each summarized for us |
