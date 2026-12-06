@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Orb Catch</title>
+<style>
+  html,body{margin:0;height:100%;background:#0b0d16;overflow:hidden;touch-action:none;font:16px system-ui,sans-serif;color:#e8e6ff}
+  canvas{display:block;width:100vw;height:100dvh}
+  #hud{position:fixed;top:max(10px,env(safe-area-inset-top));left:14px;right:14px;display:flex;justify-content:space-between;pointer-events:none;font-weight:600}
+  #msg{position:fixed;inset:0;display:grid;place-items:center;text-align:center;pointer-events:none}
+  #msg small{opacity:.5}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hud"><span id="score">0</span><span id="lives">● ● ●</span></div>
+<div id="msg"><div><h1>Orb Catch</h1><p>tap the orbs before they fall</p><p>tap to start</p><small>build __BUILD__</small></div></div>
+<script src="./game.js"></script>
+</body>
+</html>
