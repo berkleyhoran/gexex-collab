@@ -8,16 +8,25 @@
 > working toward a dimensional teleporter that reaches the god-planets hanging in the sky (note #4).
 
 ## Pillars (3-5 things every feature must serve)
-- _TBD_
+- _TBD, to be agreed._ Strong candidates from kdizzle's DESIGN.md that match berk's notes:
+  engine-level element simulation; alchemy + magic on the same properties; planes / ley lines /
+  teleportation; a world of ruins and vaults; creatures and collection. (See research/5.)
 
 ## Feel / references
-- _TBD_
+- kdizzle: Minecraft, Vintage Story, D&D, Terraria, Fallout: New Vegas, Skyrim, the Aether mod, Noita,
+  Critical Role (Aeor, levistone).
+- berk: house gaussian-splat look; dreamy, old-game, PS2-fog feel.
 
 ## Scope reality check
 A mega game ships as a series of small, playable slices. Each milestone in PLAN.md ends in
 something you can play on a phone at /live/megagame/.
 
 ## Open questions (blocking first)
+- [ ] **Platform + engine (TOP, blocks everything):** kdizzle's design says a **custom C# engine,
+  desktop, server-authoritative** ([research/5](research/5-kdizzle-voxel-prototype0.md)); the hub plan
+  leaned **phone-first browser** (three.js + splats, [research/1](research/1-engine-options.md)). Options:
+  (a) C# desktop first, (b) browser/phone first, (c) C# sim core with a browser client later, or
+  (d) the rules as shared data and two clients. Berk + kdizzle decide.
 - [ ] What's the core loop: what does the player do minute to minute?
 - [ ] Genre and camera (2D/3D, top-down/third-person/first-person)?
 - [ ] Single-player, co-op, or multiplayer? (Multiplayer needs a server; ask the steward for options.)
@@ -29,6 +38,9 @@ something you can play on a phone at /live/megagame/.
 - [ ] Working title
 - [ ] Element sim depth: how "real" is the chemistry? (full periodic table vs a curated ~20-40
   elements + alloys; simple recipes vs a real reaction/temperature model)
+  *Partly answered by kdizzle's Prototype 0:* a real heat/phase/reaction model with data-driven
+  materials runs at 0.6 ms idle on desktop and is fun to poke at. Still open: how many elements,
+  and the cost on a phone/browser.
 - [ ] Camera for a voxel world: first-person, third-person, or both?
 - [ ] How do magic and science relate: separate tech trees, or the same rules seen two ways?
 - [ ] Teleporters: found and repaired, or crafted? Do they connect distinct biomes/regions?
