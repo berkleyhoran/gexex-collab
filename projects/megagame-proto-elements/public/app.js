@@ -19,10 +19,10 @@ uniform mat4 uVP; out vec4 vCol; out float vShade; out float vDist;
 void main(){ gl_Position = uVP * vec4(aPos,1.0); vCol = aCol; vShade = aShade; vDist = gl_Position.w; }`
 const FS = `#version 300 es
 precision mediump float; in vec4 vCol; in float vShade; in float vDist; out vec4 o;
-uniform vec3 uFog;
+uniform vec3 uFog; uniform vec2 uFogRange;
 void main(){
   vec3 c = vCol.rgb * vShade;
-  float f = clamp((vDist - 60.0) / 90.0, 0.0, 1.0);
+  float f = clamp((vDist - uFogRange.x) / (uFogRange.y - uFogRange.x), 0.0, 1.0) * 0.85;
   o = vec4(mix(c, uFog, f), 1.0);
 }`
 function shader (type, src) {
@@ -32,7 +32,7 @@ function shader (type, src) {
 }
 const prog = gl.createProgram()
 gl.attachShader(prog, shader(gl.VERTEX_SHADER, VS)); gl.attachShader(prog, shader(gl.FRAGMENT_SHADER, FS)); gl.linkProgram(prog)
-const uVP = gl.getUniformLocation(prog, 'uVP'), uFog = gl.getUniformLocation(prog, 'uFog')
+const uVP = gl.getUniformLocation(prog, 'uVP'), uFog = gl.getUniformLocation(prog, 'uFog'), uFogRange = gl.getUniformLocation(prog, 'uFogRange')
 const vao = gl.createVertexArray(), vbo = gl.createBuffer()
 gl.bindVertexArray(vao); gl.bindBuffer(gl.ARRAY_BUFFER, vbo)
 // x y z (f32) | r g b a (u8 norm) | shade (f32)  = 20 bytes
@@ -252,7 +252,7 @@ function frame (now) {
   if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h }
   gl.viewport(0, 0, w, h)
   gl.clearColor(0.043, 0.051, 0.086, 1); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT)
-  gl.useProgram(prog); gl.uniformMatrix4fv(uVP, false, viewProj().vp); gl.uniform3f(uFog, 0.043, 0.051, 0.086)
+  gl.useProgram(prog); gl.uniformMatrix4fv(uVP, false, viewProj().vp); gl.uniform3f(uFog, 0.043, 0.051, 0.086); gl.uniform2f(uFogRange, cam.dist + 10, cam.dist + 90)
   gl.bindVertexArray(vao); gl.drawArrays(gl.TRIANGLES, 0, vertCount)
 
   frames++
