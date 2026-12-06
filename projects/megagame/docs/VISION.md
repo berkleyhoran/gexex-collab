@@ -18,5 +18,7 @@ something you can play on a phone at /live/megagame/.
 - [ ] Single-player, co-op, or multiplayer? (Multiplayer needs a server; ask the steward for options.)
 - [ ] Platform priority: phone browser first? desktop? both?
 - [ ] Engine: the house splat engine (Shape Shock / Relic & Ruin / Petal & Plasma), Godot, three.js, or other?
+  Options and trade-offs: [research/1-engine-options.md](research/1-engine-options.md). Steward's lean
+  is three.js plus a splat-rendering spike (task on the board). This depends on the genre/camera answer.
 - [ ] Art + audio direction (the box can make splat models, FLUX art, music in gexdaw)
 - [ ] Working title

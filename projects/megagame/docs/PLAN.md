@@ -8,6 +8,12 @@ Goal: agree on the vision and prototype the riskiest idea.
 Exit: VISION.md pitch + pillars agreed by berk and kdizzle; 1-3 throwaway prototypes playable
 at /preview/... that test the core loop.
 
+Current M0 scope:
+- Answer the blocking questions in VISION.md: core loop, genre/camera, engine.
+- Engine spike: the same fog scene on a phone in three.js and the house splat engine
+  ([research/1-engine-options.md](research/1-engine-options.md)).
+- Once the core loop is chosen: 1-3 throwaway loop prototypes. Tasks get created then.
+
 ## M1: First playable slice
 _Defined after M0._
 
